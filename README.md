@@ -147,7 +147,7 @@ http://localhost:8888/user-service/default
 
 ## 🧑‍💻 Author
 
-**Vishal**
+**Vishal Gavali - **
 Computer Engineering Student
 
 ---
